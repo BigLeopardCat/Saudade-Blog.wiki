@@ -55,4 +55,4 @@
 完成后核对状态和通知。用户自己的申请入口在个人中心「对话额度」，不是后台权限申请。
 
 **完成标志：**刷新后的账号/申请状态与操作结果一致，必要时让测试账号重新登录验证。
-[账号契约](https://github.com/BigLeopardCat/Saudade-Blog/blob/cd2c54366d5ae97a30e14d7a2c384a22ae5ff3af/docs/account-actions.md)说明版本和权限边界。
+[账号契约](https://github.com/BigLeopardCat/Saudade-Blog/blob/385175473ce0c2e18c376cb51e87eb63cf8022fe/docs/account-actions.md)说明版本和权限边界。

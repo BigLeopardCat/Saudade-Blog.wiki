@@ -11,5 +11,5 @@
 - [前台阅读、搜索与日常互动](https://github.com/BigLeopardCat/Saudade-Blog/wiki/Reading-and-Community)
 - [Agent、组件和宿主的接入](https://github.com/BigLeopardCat/Saudade-Blog/wiki/Agent-Integration)
 - [故障定位、备份与恢复](https://github.com/BigLeopardCat/Saudade-Blog/wiki/Operations-and-Recovery)
-- [仓库规范](https://github.com/BigLeopardCat/Saudade-Blog/blob/cd2c54366d5ae97a30e14d7a2c384a22ae5ff3af/docs/README.md)
+- [仓库规范](https://github.com/BigLeopardCat/Saudade-Blog/blob/385175473ce0c2e18c376cb51e87eb63cf8022fe/docs/README.md)
 - [配套 Wiki](https://github.com/BigLeopardCat/saudade-blog-agent/wiki)

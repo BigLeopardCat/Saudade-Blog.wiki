@@ -96,7 +96,7 @@ curl --fail http://127.0.0.1:8080/api/health/ready
 ## 5. 公开访问和 HTTPS
 
 默认回环端口适合由宿主反向代理提供公网 HTTPS。也可让容器 nginx 直接终止 TLS，
-按[证书与端口配置](https://github.com/BigLeopardCat/Saudade-Blog/blob/cd2c54366d5ae97a30e14d7a2c384a22ae5ff3af/deploy/docker/README.md#tls-与隔离)配置自己的域名、证书和监听地址。
+按[证书与端口配置](https://github.com/BigLeopardCat/Saudade-Blog/blob/385175473ce0c2e18c376cb51e87eb63cf8022fe/deploy/docker/README.md#tls-与隔离)配置自己的域名、证书和监听地址。
 证书续期不会自动完成；不要只把 URL 改成 https 却没有证书与 TLS 监听。
 
 ## 已有站点升级
@@ -108,5 +108,5 @@ curl --fail http://127.0.0.1:8080/api/health/ready
 5. 验证真实页面与关键操作；异常时先确认 schema 向后兼容，再回到原版本。
 
 不要用删除卷的方式“重新安装”。已有核心博客追加 Agent、离线镜像交付与完整回滚命令见
-[容器指南](https://github.com/BigLeopardCat/Saudade-Blog/blob/cd2c54366d5ae97a30e14d7a2c384a22ae5ff3af/deploy/docker/README.md)。
-原生 systemd 实例走[原生运维](https://github.com/BigLeopardCat/Saudade-Blog/blob/cd2c54366d5ae97a30e14d7a2c384a22ae5ff3af/docs/deployment-and-ops.md)，不混用两套状态目录。
+[容器指南](https://github.com/BigLeopardCat/Saudade-Blog/blob/385175473ce0c2e18c376cb51e87eb63cf8022fe/deploy/docker/README.md)。
+原生 systemd 实例走[原生运维](https://github.com/BigLeopardCat/Saudade-Blog/blob/385175473ce0c2e18c376cb51e87eb63cf8022fe/docs/deployment-and-ops.md)，不混用两套状态目录。
