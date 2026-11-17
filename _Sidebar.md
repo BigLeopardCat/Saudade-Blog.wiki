@@ -6,5 +6,5 @@
 - [安装与升级](https://github.com/BigLeopardCat/Saudade-Blog/wiki/Installing-and-Upgrading)
 - [Agent 接入](https://github.com/BigLeopardCat/Saudade-Blog/wiki/Agent-Integration)
 - [运维与恢复](https://github.com/BigLeopardCat/Saudade-Blog/wiki/Operations-and-Recovery)
-- [仓库文档](https://github.com/BigLeopardCat/Saudade-Blog/blob/ea079ed9829abbd58de048619cec8cef35390613/docs/README.md)
+- [仓库文档](https://github.com/BigLeopardCat/Saudade-Blog/blob/6d2d58533eff95c1df893eb540b2303a76c0f421/docs/README.md)
 - [Agent Wiki](https://github.com/BigLeopardCat/saudade-blog-agent/wiki)

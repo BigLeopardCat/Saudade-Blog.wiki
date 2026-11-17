@@ -6,7 +6,7 @@
 ## 新安装
 
 1. 在构建机或 CI 准备已审查的干净源码。低内存生产服务器不承担完整镜像编译。
-2. 按[容器首次安装](https://github.com/BigLeopardCat/Saudade-Blog/blob/ea079ed9829abbd58de048619cec8cef35390613/deploy/docker/README.md#首次安装)选择站点地址、TLS 与功能组合。
+2. 按[容器首次安装](https://github.com/BigLeopardCat/Saudade-Blog/blob/6d2d58533eff95c1df893eb540b2303a76c0f421/deploy/docker/README.md#首次安装)选择站点地址、TLS 与功能组合。
 3. 审阅私有配置和首次管理员文件。初始账号仅在空用户表创建；已有账号不通过重跑初始化接管。
 4. 启动后核对就绪、站点来源、管理员登录、文章与原图，再启用需要的可选能力。
 
@@ -23,5 +23,5 @@
 回滚先确认 schema 向后兼容；不兼容时停写并走备份恢复，不让旧程序直接使用不兼容结构。
 
 命令只在规范入口维护：
-[容器升级与回滚](https://github.com/BigLeopardCat/Saudade-Blog/blob/ea079ed9829abbd58de048619cec8cef35390613/deploy/docker/README.md#升级与回滚)、
-[原生部署运维](https://github.com/BigLeopardCat/Saudade-Blog/blob/ea079ed9829abbd58de048619cec8cef35390613/docs/deployment-and-ops.md)。
+[容器升级与回滚](https://github.com/BigLeopardCat/Saudade-Blog/blob/6d2d58533eff95c1df893eb540b2303a76c0f421/deploy/docker/README.md#升级与回滚)、
+[原生部署运维](https://github.com/BigLeopardCat/Saudade-Blog/blob/6d2d58533eff95c1df893eb540b2303a76c0f421/docs/deployment-and-ops.md)。

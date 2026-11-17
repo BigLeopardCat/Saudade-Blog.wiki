@@ -21,5 +21,5 @@
 接入 Agent 后，在编辑器请求“只润色第二段，保留代码和事实”。逐段审阅差异并采纳，
 摘要经确认卡应用，最后仍检查保存与发布流程。长差异向下滚动核对完整内容。
 
-具体版本约束见[协作编辑](https://github.com/BigLeopardCat/Saudade-Blog/blob/ea079ed9829abbd58de048619cec8cef35390613/docs/article-collaboration.md)，
-当前操作入口见[使用指南](https://github.com/BigLeopardCat/Saudade-Blog/blob/ea079ed9829abbd58de048619cec8cef35390613/docs/user-guide.md)。
+具体版本约束见[协作编辑](https://github.com/BigLeopardCat/Saudade-Blog/blob/6d2d58533eff95c1df893eb540b2303a76c0f421/docs/article-collaboration.md)，
+当前操作入口见[使用指南](https://github.com/BigLeopardCat/Saudade-Blog/blob/6d2d58533eff95c1df893eb540b2303a76c0f421/docs/user-guide.md)。

@@ -1,7 +1,7 @@
 # Saudade Blog 使用与维护教程
 
 从写作、图库、安装和故障恢复开始。版本化的界面说明与接口要求仍由
-[仓库文档](https://github.com/BigLeopardCat/Saudade-Blog/blob/ea079ed9829abbd58de048619cec8cef35390613/docs/README.md)维护。
+[仓库文档](https://github.com/BigLeopardCat/Saudade-Blog/blob/6d2d58533eff95c1df893eb540b2303a76c0f421/docs/README.md)维护。
 
 | 任务 | 教程 |
 | --- | --- |
@@ -11,8 +11,8 @@
 | 接入看板娘、聊天与协作 | [Agent 接入](https://github.com/BigLeopardCat/Saudade-Blog/wiki/Agent-Integration) |
 | 判断故障归属、备份与恢复 | [运维与恢复](https://github.com/BigLeopardCat/Saudade-Blog/wiki/Operations-and-Recovery) |
 
-开发者从[架构](https://github.com/BigLeopardCat/Saudade-Blog/blob/ea079ed9829abbd58de048619cec8cef35390613/docs/architecture.md)与
-[代码导读](https://github.com/BigLeopardCat/Saudade-Blog/blob/ea079ed9829abbd58de048619cec8cef35390613/docs/code-reading.md)开始。
+开发者从[架构](https://github.com/BigLeopardCat/Saudade-Blog/blob/6d2d58533eff95c1df893eb540b2303a76c0f421/docs/architecture.md)与
+[代码导读](https://github.com/BigLeopardCat/Saudade-Blog/blob/6d2d58533eff95c1df893eb540b2303a76c0f421/docs/code-reading.md)开始。
 模型循环、全文总结、任务确认与后台计划的教程见
 [Agent Wiki](https://github.com/BigLeopardCat/saudade-blog-agent/wiki)。
 

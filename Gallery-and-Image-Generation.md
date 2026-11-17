@@ -13,7 +13,7 @@
 3. 比较铺满裁切与完整显示，核对实际文章卡片以及详情横幅。
 4. 应用选择后核对文章草稿保存状态，再决定发布。
 
-列表成功但裁剪失败时，按[图片排障](https://github.com/BigLeopardCat/Saudade-Blog/blob/ea079ed9829abbd58de048619cec8cef35390613/docs/troubleshooting.md#图片加载的具体检查)
+列表成功但裁剪失败时，按[图片排障](https://github.com/BigLeopardCat/Saudade-Blog/blob/6d2d58533eff95c1df893eb540b2303a76c0f421/docs/troubleshooting.md#图片加载的具体检查)
 检查选中后的真实资源请求；不要反复上传同一图片或绕过访问授权。
 
 ## 两次审阅 AI 生图
@@ -23,4 +23,4 @@
 Rust 可直接提供生图入口，不要求必须启动聊天 Agent。
 
 超时或未知结果先查原任务，不重复点击付费生成。图库凭据、短期预览链接与发布工具凭据
-用途不同，配置入口见[配置导航](https://github.com/BigLeopardCat/Saudade-Blog/blob/ea079ed9829abbd58de048619cec8cef35390613/docs/configuration.md)。
+用途不同，配置入口见[配置导航](https://github.com/BigLeopardCat/Saudade-Blog/blob/6d2d58533eff95c1df893eb540b2303a76c0f421/docs/configuration.md)。
