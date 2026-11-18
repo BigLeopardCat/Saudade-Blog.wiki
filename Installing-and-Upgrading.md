@@ -3,6 +3,8 @@
 这条路线适用于**新的 Linux 主机或独立测试环境**。已有站点直接看本页升级部分，
 不重建数据库或覆盖配置。默认只安装核心博客，Agent、调度、R2 和模型均为可选。
 
+Release 提供预构建安装包时，可以按[预构建快速安装](https://github.com/BigLeopardCat/Saudade-Blog/blob/bd23142e99ab8f84543e571763b9a5bce5ba4b20/deploy/prebuilt.md)导入镜像，再使用本页流程加 `--no-build`，避免在小服务器编译。先核对平台和完整提交，不能混用不同版本的源码与镜像。
+
 ## 1. 准备环境与地址
 
 准备 Git、Python 3.10+、Docker Engine、Docker Compose 2.30+，用部署账号核对：
@@ -96,7 +98,7 @@ curl --fail http://127.0.0.1:8080/api/health/ready
 ## 5. 公开访问和 HTTPS
 
 默认回环端口适合由宿主反向代理提供公网 HTTPS。也可让容器 nginx 直接终止 TLS，
-按[证书与端口配置](https://github.com/BigLeopardCat/Saudade-Blog/blob/385175473ce0c2e18c376cb51e87eb63cf8022fe/deploy/docker/README.md#tls-与隔离)配置自己的域名、证书和监听地址。
+按[证书与端口配置](https://github.com/BigLeopardCat/Saudade-Blog/blob/bd23142e99ab8f84543e571763b9a5bce5ba4b20/deploy/docker/README.md#tls-与隔离)配置自己的域名、证书和监听地址。
 证书续期不会自动完成；不要只把 URL 改成 https 却没有证书与 TLS 监听。
 
 ## 已有站点升级
@@ -108,5 +110,5 @@ curl --fail http://127.0.0.1:8080/api/health/ready
 5. 验证真实页面与关键操作；异常时先确认 schema 向后兼容，再回到原版本。
 
 不要用删除卷的方式“重新安装”。已有核心博客追加 Agent、离线镜像交付与完整回滚命令见
-[容器指南](https://github.com/BigLeopardCat/Saudade-Blog/blob/385175473ce0c2e18c376cb51e87eb63cf8022fe/deploy/docker/README.md)。
-原生 systemd 实例走[原生运维](https://github.com/BigLeopardCat/Saudade-Blog/blob/385175473ce0c2e18c376cb51e87eb63cf8022fe/docs/deployment-and-ops.md)，不混用两套状态目录。
+[容器指南](https://github.com/BigLeopardCat/Saudade-Blog/blob/bd23142e99ab8f84543e571763b9a5bce5ba4b20/deploy/docker/README.md)。
+原生 systemd 实例走[原生运维](https://github.com/BigLeopardCat/Saudade-Blog/blob/bd23142e99ab8f84543e571763b9a5bce5ba4b20/docs/deployment-and-ops.md)，不混用两套状态目录。

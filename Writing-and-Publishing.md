@@ -73,4 +73,4 @@
 图：原文、修改建议与采纳入口。示例数据仅用于说明。
 
 AI 建议不是已保存的文章，生成或保留图片也不会自动发布。
-当前约束见[协作编辑](https://github.com/BigLeopardCat/Saudade-Blog/blob/385175473ce0c2e18c376cb51e87eb63cf8022fe/docs/article-collaboration.md)。
+当前约束见[协作编辑](https://github.com/BigLeopardCat/Saudade-Blog/blob/bd23142e99ab8f84543e571763b9a5bce5ba4b20/docs/article-collaboration.md)。
