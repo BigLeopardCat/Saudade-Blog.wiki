@@ -21,7 +21,7 @@
 3. 在列表核对用户名和实际角色，再通过私下渠道交付初始凭据，让对方登录验证。
 4. 需要后续管理时，以账号名/编号定位；昵称可能重复，不直接把昵称当身份。
 
-![账号管理页，显示示例账号、角色、额度和操作入口](https://raw.githubusercontent.com/wiki/BigLeopardCat/Saudade-Blog/assets/users.jpg)
+![账号管理页，显示示例账号、角色、额度和操作入口](assets/users.jpg)
 
 图：账号管理页，显示示例账号、角色、额度和操作入口。示例数据仅用于说明。
 
@@ -55,4 +55,4 @@
 完成后核对状态和通知。用户自己的申请入口在个人中心「对话额度」，不是后台权限申请。
 
 **完成标志：**刷新后的账号/申请状态与操作结果一致，必要时让测试账号重新登录验证。
-[账号契约](https://github.com/BigLeopardCat/Saudade-Blog/blob/bd23142e99ab8f84543e571763b9a5bce5ba4b20/docs/account-actions.md)说明版本和权限边界。
+[账号契约](https://github.com/BigLeopardCat/Saudade-Blog/blob/main/docs/account-actions.md)说明版本和权限边界。

@@ -11,7 +11,7 @@
 4. 点击「创建分类」，看到新条目后重新打开编辑，核对保存的字段。
 5. 打开一篇文章，在发布设置中选择该分类，保存或发布后再从前台分类入口核对。
 
-![新建分类，展示名称、路径、介绍和创建按钮](https://raw.githubusercontent.com/wiki/BigLeopardCat/Saudade-Blog/assets/category.jpg)
+![新建分类，展示名称、路径、介绍和创建按钮](assets/category.jpg)
 
 图：新建分类，展示名称、路径、介绍和创建按钮。示例数据仅用于说明。
 
@@ -26,7 +26,7 @@
 4. 编辑一个已有标签时核对界面显示“主标签”还是“子标签”，不要仅凭数字编号判断层级。
 5. 回到文章编辑/发布设置选择需要的标签，保存后检查前台标签和检索结果。
 
-![父子标签树与当前编辑层级](https://raw.githubusercontent.com/wiki/BigLeopardCat/Saudade-Blog/assets/tags.jpg)
+![父子标签树与当前编辑层级](assets/tags.jpg)
 
 图：父子标签树与当前编辑层级。示例数据仅用于说明。
 
@@ -40,4 +40,4 @@
 通过 Agent 修改时，使用准确名称或编号，并核对确认卡上的层级、父标签和目标文章。
 
 **完成标志：**字典列表能重读到保存结果，目标文章保存后显示正确分类/标签。
-当前接口范围见[后台目录](https://github.com/BigLeopardCat/Saudade-Blog/blob/bd23142e99ab8f84543e571763b9a5bce5ba4b20/docs/admin-catalog-api.md)。
+当前接口范围见[后台目录](https://github.com/BigLeopardCat/Saudade-Blog/blob/main/docs/admin-catalog-api.md)。

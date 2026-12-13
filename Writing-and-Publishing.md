@@ -33,7 +33,7 @@
 | 封面 | 从图库选择，分别预览卡片与详情显示方式 |
 | 可见性与其他选项 | 核对公开/私有等状态和当前界面可用设置，再发布 |
 
-![发布窗口，显示标题、描述、可见性及发布按钮](https://raw.githubusercontent.com/wiki/BigLeopardCat/Saudade-Blog/assets/publication.jpg)
+![发布窗口，显示标题、描述、可见性及发布按钮](assets/publication.jpg)
 
 图：发布窗口，显示标题、描述、可见性及发布按钮。示例数据仅用于说明。
 
@@ -43,7 +43,7 @@
 竖图、海报或文字图片先比较完整显示；铺满裁切时拖动位置与调整缩放，核对重要内容没有丢失。
 卡片和详情横幅分别看，确认后再检查草稿保存。
 
-![完整显示与铺满裁切、实际卡片预览](https://raw.githubusercontent.com/wiki/BigLeopardCat/Saudade-Blog/assets/cover-display.jpg)
+![完整显示与铺满裁切、实际卡片预览](assets/cover-display.jpg)
 
 图：完整显示与铺满裁切、实际卡片预览。示例数据仅用于说明。
 
@@ -68,9 +68,9 @@
 阅读红删绿增的差异，逐段或整批采纳，之后检查保存；摘要通过独立确认卡应用。
 长差异向下滚动读完，自己的继续输入或切换文章会使旧提议需要重新读取。
 
-![原文、修改建议与采纳入口](https://raw.githubusercontent.com/wiki/BigLeopardCat/Saudade-Blog/assets/editor-review.jpg)
+![原文、修改建议与采纳入口](assets/editor-review.jpg)
 
 图：原文、修改建议与采纳入口。示例数据仅用于说明。
 
 AI 建议不是已保存的文章，生成或保留图片也不会自动发布。
-当前约束见[协作编辑](https://github.com/BigLeopardCat/Saudade-Blog/blob/bd23142e99ab8f84543e571763b9a5bce5ba4b20/docs/article-collaboration.md)。
+当前约束见[协作编辑](https://github.com/BigLeopardCat/Saudade-Blog/blob/main/docs/article-collaboration.md)。

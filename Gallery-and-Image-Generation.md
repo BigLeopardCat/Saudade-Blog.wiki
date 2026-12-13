@@ -5,12 +5,12 @@
 
 ## 1. 浏览和整理
 
-![图库中的文件夹、图片和明确选择入口](https://raw.githubusercontent.com/wiki/BigLeopardCat/Saudade-Blog/assets/gallery.jpg)
+![图库中的文件夹、图片和明确选择入口](assets/gallery.jpg)
 
 按文件夹浏览，点击缩略图查看详情；批量操作主动勾选图片，打开详情不等于选中。
 可以新建文件夹、重命名、添加描述和收藏，再重新打开核对结果。
 
-![图片详情、描述和操作入口](https://raw.githubusercontent.com/wiki/BigLeopardCat/Saudade-Blog/assets/gallery-detail.jpg)
+![图片详情、描述和操作入口](assets/gallery-detail.jpg)
 
 描述写清图片内容和适合的用途，便于检索或 Agent 选封面。
 删除前核对对象与引用影响，删除按钮不是关闭详情。复制形成独立副本，移动改变位置；
@@ -23,10 +23,10 @@
 3. 比较「完整显示」与「铺满裁切」，检查卡片标题覆盖及详情横幅。
 4. 确认选择，核对草稿保存，再决定是否发布文章。
 
-![从图库选中图片后的封面预览](https://raw.githubusercontent.com/wiki/BigLeopardCat/Saudade-Blog/assets/gallery-cover.jpg)
+![从图库选中图片后的封面预览](assets/gallery-cover.jpg)
 
 列表、缩略图、选中预览和裁剪是不同资源请求；某一步失败按
-[图片排障](https://github.com/BigLeopardCat/Saudade-Blog/blob/bd23142e99ab8f84543e571763b9a5bce5ba4b20/docs/troubleshooting.md#图片加载的具体检查)查实际状态，
+[图片排障](https://github.com/BigLeopardCat/Saudade-Blog/blob/main/docs/troubleshooting.md#图片加载的具体检查)查实际状态，
 不反复上传同一张图片，也不绕过访问授权。
 
 ## 3. 审阅一次生成请求
@@ -34,7 +34,7 @@
 点击「AI 生图」，填写提示词、模型、尺寸/质量，并按需选参考图。
 例如“给异步编程文章做一张无文字封面”，随后点击「预览请求」。
 
-![生图请求预览及生成前的明确批准按钮](https://raw.githubusercontent.com/wiki/BigLeopardCat/Saudade-Blog/assets/generation-request.jpg)
+![生图请求预览及生成前的明确批准按钮](assets/generation-request.jpg)
 
 核对完整提示词、实际模型、尺寸、质量和冻结参考图，再点击
 「确认提示词与参考图，开始生成」。此时才可能调用计费服务。
@@ -42,7 +42,7 @@
 
 ## 4. 查看结果，再决定保留
 
-![真实结果审阅阶段与独立入库按钮](https://raw.githubusercontent.com/wiki/BigLeopardCat/Saudade-Blog/assets/generation-result.jpg)
+![真实结果审阅阶段与独立入库按钮](assets/generation-result.jpg)
 
 图中粉色图片是合成占位图，不代表模型输出质量。
 查看结果和参考图，决定「确认结果并存入图库」或拒绝。等待保存完成、获得真实图片编号后，
@@ -51,7 +51,15 @@
 生成中和保存中不能当作完成。超时或结果未知先查原任务与供应商记录，不盲目再生成一次。
 Rust 自身可提供生图界面，不要求必须通过聊天 Agent 操作。
 
-## 5. 配置 R2
+## 5. 通过 Agent 协助整理图库
+
+已接入 Agent v2 的管理员也可直接在对话框管理图库（复用与后台完全相同的事务锁与引用栅栏）：
+
+- **查看与筛选**：如“查看图库里的未分类图片”或“列出 R2 图库里的收藏图片”（只读，直接返回目录列表与图片清单）。
+- **低风险整理（直接执行）**：新建相册目录、移动单张图片、修改单张图片的显示名/简介/收藏状态、将指定图片设为文章封面。
+- **高风险操作（弹出确认卡）**：批量移动/收藏（>1 张）、删除空目录或删除图片。删除图片时若图片正被任何文章正文/封面、评论、河灯或头像引用，宿主会自动拦截返回冲突，绝不破坏已有内容；未引用图片才会进入异步存储清理队列。
+
+## 6. 配置 R2
 
 从图库的配置入口或后台站点配置进入「图库存储」，按
 [站点配置](https://github.com/BigLeopardCat/Saudade-Blog/wiki/Site-Configuration)填写自己的桶、前缀和公开来源。

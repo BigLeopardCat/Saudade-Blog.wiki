@@ -10,7 +10,7 @@
 3. 点击保存，等待明确成功，核对公告列表和前台展示。
 4. 需要首页突出展示时，在列表设置置顶，再检查首页置顶区。
 
-![新增公告的标题、正文和保存按钮](https://raw.githubusercontent.com/wiki/BigLeopardCat/Saudade-Blog/assets/announcement.jpg)
+![新增公告的标题、正文和保存按钮](assets/announcement.jpg)
 
 图：新增公告的标题、正文和保存按钮。示例数据仅用于说明。
 
@@ -40,4 +40,4 @@ Agent 的读取行为不一定自动标为已读，修改已读状态属于独�
 历史成功说明当时提交过，公告后来可能已被修改或删除。
 
 **完成标志：**目标公告/通知可重新读取、受众正确、未读或置顶状态与操作一致。
-详见[通知与信箱](https://github.com/BigLeopardCat/Saudade-Blog/blob/bd23142e99ab8f84543e571763b9a5bce5ba4b20/docs/mailbox-api.md)。
+详见[通知与信箱](https://github.com/BigLeopardCat/Saudade-Blog/blob/main/docs/mailbox-api.md)。

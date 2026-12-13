@@ -25,13 +25,14 @@
 | DATABASE_URL | 本安装的 PostgreSQL 业务库连接 | 把测试库、Agent 库或其他站点的库填进来 |
 | JWT_SECRET | 安装器生成或独立随机的登录签名密钥 | 使用模板值、把它交给 Agent 或暴露前端 |
 | SITE_URL | 用户实际访问的完整站点来源，例如 https://blog.example.com | 写成 Docker 服务名或漏掉必要端口 |
-| VITE_SITE_URL | 常规前端构建使用的站点来源 | 只改后端却期待旧静态文件改变；容器可移植模式另按部署指南处理 |
+| SITE_TITLE / SITE_DESCRIPTION / SITE_AUTHOR | 动态 `/rss.xml`、`/llms.txt` 与 `/article/{id}.md` 使用的站点元信息 | 留空时回退中立默认文案，无需硬编码进源码 |
+| VITE_SITE_URL / VITE_SITE_DESCRIPTION / VITE_SITE_KEYWORDS | 前端构建时注入的站点来源、SEO 描述与关键词 | 只改后端却期待旧静态文件改变；容器可移植模式另按部署指南处理 |
 | UPLOAD_DIR | 可持久写入并随备份保留的上传目录 | 放进每次替换的发布目录 |
-| AGENT_URL | Rust 能访问的内部 Agent 聊天地址 | 让浏览器直连内部端口，或用不存在的 Docker/loopback 地址 |
-| AGENT_ASSERTION_SECRET | Rust 与 Agent 相同的服务身份断言密钥 | 两端各生成一个不同值 |
+| AGENT_URL / AGENT_INTERNAL_BASE | Rust 访问内部 Agent 的聊天地址及 v2 统一基址（如 `http://127.0.0.1:8010`） | 让浏览器直连内部端口，或把 `/chat` 拼进基址 |
+| AGENT_ASSERTION_SECRET / RAG_WEBHOOK_SECRET | Rust 与 Agent 共享的身份断言密钥与 RAG 增量同步签名密钥（后者留空沿用前者） | 两端各生成一个不同值 |
 | BLOG_DELEGATION_SECRET | 仅 Rust 持有的工具委托签名密钥 | 复制给 Agent；它应转发宿主签发的有限委托 |
 
-模型、邮箱、审核和图片生成字段从[环境模板](https://github.com/BigLeopardCat/Saudade-Blog/blob/bd23142e99ab8f84543e571763b9a5bce5ba4b20/.env.example)
+模型、邮箱、审核和图片生成字段从[环境模板](https://github.com/BigLeopardCat/Saudade-Blog/blob/main/.env.example)
 逐项选择。未使用的可选能力保持关闭，不要为了清空提示填入假密钥。
 
 ## 后台站点设置
@@ -58,7 +59,7 @@ Secret Access Key 和该桶对应的 S3 endpoint。不要把公开图片域名�
 | 公开域名 | 真实可读取图片的来源，例如 https://img.example.com |
 | 配额 | 本站用于展示和限制的容量设置，不等于云服务商账单或余额 |
 
-![后台图库存储的开关、桶、前缀、公开域名和配额](https://raw.githubusercontent.com/wiki/BigLeopardCat/Saudade-Blog/assets/r2-settings.jpg)
+![后台图库存储的开关、桶、前缀、公开域名和配额](assets/r2-settings.jpg)
 
 图：保存的示例配置与实际使用量。这里不填写 Access Key 或 Secret Key。
 
@@ -70,9 +71,20 @@ Secret Access Key 和该桶对应的 S3 endpoint。不要把公开图片域名�
 浏览器跨域报错时，按真实请求检查允许的本站 origin、方法和请求头，见
 [R2 CORS](https://developers.cloudflare.com/r2/buckets/cors/)；origin 不包含文章路径。
 
+## 动态 SEO 与 GEO 订阅源
+
+博客后端直连 PostgreSQL 动态提供以下公开端点（无需手动维护静态文件，随文章发布自动更新）：
+
+- `/rss.xml`：标准 RSS 2.0 订阅源（最新公开文章）；
+- `/llms.txt`：遵循 `llmstxt.org` 的站内文章 Markdown 索引；
+- `/article/{id}.md`：单篇公开文章的 YAML Frontmatter + 原始 Markdown 正文（草稿与私密文章返回 `404`）；
+- 前台页面自动注入 Schema.org JSON-LD（`WebSite` / `Blog` / `BlogPosting`）与 Open Graph 元标签。
+
+使用 Nginx 反向代理时，需将 `/rss.xml`、`/llms.txt` 及 `^/article/[0-9]+\.md$` 转发至 Rust 后端端口。
+
 ## 改完怎样生效
 
 后台设置保存后按页面提示重读；服务端环境变更需要按安装方式重启对应服务；
 前端构建字段改变需要重新构建和发布静态文件。生产使用部署指南里的命令，不能直接启动开发工作树。
 先核对就绪、实际构建和一次只读请求，再验收需要的功能。
-完整来源与升级约束见[配置导航](https://github.com/BigLeopardCat/Saudade-Blog/blob/bd23142e99ab8f84543e571763b9a5bce5ba4b20/docs/configuration.md)。
+完整来源与升级约束见[配置导航](https://github.com/BigLeopardCat/Saudade-Blog/blob/main/docs/configuration.md)。
